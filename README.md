@@ -1,0 +1,2 @@
+# Crypto-Edge-
+AI bot 
